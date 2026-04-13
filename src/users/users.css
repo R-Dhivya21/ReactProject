@@ -1,0 +1,106 @@
+/* User Search Styles */
+.search-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 1rem 0;
+  flex-wrap: wrap;
+}
+
+.user-search {
+  flex: 1 1 280px;
+  padding: 0.75rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.75rem;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.user-search:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.12);
+}
+
+.search-count {
+  margin: 0;
+  color: #4b5563;
+  font-size: 0.95rem;
+}
+
+.no-results {
+  width: 100%;
+  padding: 1rem;
+  text-align: center;
+  color: #6b7280;
+}
+
+/* User Card Styles */
+.user-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(0.75rem, 2vw, 0.9375rem);
+  width: 100%;
+}
+
+.user-grid .card {
+  flex: 1 1 clamp(250px, 90%, 350px);
+  min-width: 250px;
+  background: white;
+  padding: clamp(1rem, 2vw, 1.5rem);
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  word-wrap: break-word;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(0.5rem, 1vw, 0.75rem);
+}
+
+/* User Card Row Container */
+.user-grid .card > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+/* User Card Label */
+.user-grid .card label {
+  font-weight: 500;
+  color: #666;
+  font-size: clamp(0.75rem, 1.5vw, 0.875rem);
+  margin-bottom: 0.25rem;
+  display: block;
+}
+
+/* User Card Values */
+.user-grid .card .name {
+  font-weight: 600;
+  margin: 0;
+  font-size: clamp(0.875rem, 2vw, 1rem);
+  line-height: 1.4;
+  color: #1f2937;
+}
+
+.user-grid .card .email {
+  color: #666;
+  margin: 0;
+  font-size: clamp(0.75rem, 1.5vw, 0.875rem);
+  word-break: break-all;
+  line-height: 1.4;
+}
+
+.user-grid .card .company {
+  color: #888;
+  margin: 0;
+  font-size: clamp(0.75rem, 1.5vw, 0.875rem);
+  line-height: 1.4;
+}
+
+/* Loading State */
+.user-grid ~ p {
+  font-size: clamp(0.875rem, 2vw, 1rem);
+  color: #666;
+  padding: 1rem;
+  text-align: center;
+}
